@@ -1,0 +1,75 @@
+{
+    "American English": {
+        "vocabulary_map": {
+            "lift": "elevator",
+            "flat": "apartment",
+            "lorry": "truck",
+            "biscuit": "cookie",
+            "football": "soccer",
+            "holiday": "vacation"
+        }
+    },
+    "British English": {
+        "vocabulary_map": {
+            "elevator": "lift",
+            "apartment": "flat",
+            "truck": "lorry",
+            "cookie": "biscuit",
+            "friend": "mate",
+            "hello": "hiya",
+            "good morning": "morning",
+            "soccer": "football",
+            "candy": "sweets",
+            "vacation": "holiday"
+        }
+    },
+    "Chennai Tamil": {
+        "vocabulary_map": {
+            "good morning": "kaalai vanakkam",
+            "good night": "iravu vanakkam",
+            "hello": "vanakkam",
+            "thank you": "nandri",
+            "how are you": "eppadi irukkinga",
+            "yes": "aamaa",
+            "no": "illai",
+            "friend": "nanbaa",
+            "friends": "nanbarkal",
+            "water": "tanni",
+            "food": "saapadu",
+            "welcome": "vaanga"
+            
+        }
+    },
+    "Mexican Spanish": {
+        "vocabulary_map": {
+            "hello": "hola",
+            "friend": "cuate",
+            "cool": "chido",
+            "money": "lana",
+            "car": "carro",
+            "computer": "computadora"
+        }
+    },
+    "Modern Standard Arabic": {
+        "vocabulary_map": {
+            "hello": "marhaba",
+            "thank you": "shukran",
+            "good morning": "sabah al-khayr",
+            "friend": "sadiq",
+            "yes": "naam",
+            "no": "la"
+        }
+    },
+    "Standard Hindi": {
+        "vocabulary_map": {
+            "hello": "namaste",
+            "thank you": "dhanyavaad",
+            "good morning": "suprabhat",
+            "friend": "dost",
+            "water": "paani",
+            "food": "khaana",
+            "yes": "haan",
+            "no": "nahi"
+        }
+    }
+}
